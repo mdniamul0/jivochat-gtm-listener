@@ -1,0 +1,5 @@
+{
+  "event": "jivochat_chat",
+  "chat_action": "message_sent",
+  "page_path": "/pricing/"
+}
